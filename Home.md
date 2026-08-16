@@ -1,8 +1,12 @@
 Welcome to the direct-key-handler wiki!
 
-# Key Tokens
+# Key Chord Tokens
 
-## Special Key Names
+A key chord token is a combination of optional modifier prefixes plus a base KeyName.
+
+| Modifier | Prefix | IBM PC | Mac |
+| -------- | ------ | ------ | --- |
+| Shift    |
 
 ## Special Keys without Control Codes
 
