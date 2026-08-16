@@ -52,8 +52,8 @@ Diagram for quick reference, but check facts below.
 | Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Delete |
 | Row-1 | Tab   |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
 | Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " |    | Return |
-| Row+1 |  S-   |    |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? |    | Up |    |  S-    |
-| Row+2 | (fn)  |  ^ | M- | s- |   | Space |  |    | s- | G- | Left | Down | Right |  |   |
+| Row+1 |  S-   |    |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Up |    |  S-    |
+| Row+2 | (fn)  |  ^ | M- | s- |    |   | Space |  | s- | G- | Left | Down | Right |  |   |
 
 ## Special Keys without Control Codes
 
