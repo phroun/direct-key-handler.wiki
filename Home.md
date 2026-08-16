@@ -6,7 +6,7 @@ Welcome to the direct-key-handler wiki!
 
 ## Special Keys without Control Codes
 
-| KeyName   | Character | Historic   | Description                             |
+| KeyName   | Codepoint | Historic   | Description                             |
 | --------- | ----- | ---------- | --------------------------------------- |
 | Space     |    32 | SPC        | Spacebar                                |
 | FDel      |  ~127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
@@ -37,7 +37,7 @@ Welcome to the direct-key-handler wiki!
 The "Same As" column gives equivalencies relevant for many historic Terminals.
 If the Terminal supports the "kitty protocol", these are no longer conflated (see below.)
 
-| KeyName     | Same As     | Character | Historic | Description          |
+| KeyName     | Same As     | Codepoint | Historic | Description          |
 | ----------- | ----------- | --- | -------- | -------------------- |
 | Backspace   | ^H ^8       |   8 | BS       | Some Newer Terminals Swap with Delete    |
 | Tab         | ^I          |   9 | HT       |                      |
@@ -47,7 +47,7 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 
 ## Regular Control Codes
 
-| KeyName | Character | Desc    |    | KeyName | Dec | Desc     |
+| KeyName | Codepoint | Desc    |    | KeyName | Dec | Desc     |
 | ------- | --- | ------- | -- | ------- | --- | -------- |
 | ^A      |   1 | SOH     |    | ^N      |  14 | SO       |
 | ^B      |   2 | STX     |    | ^O      |  15 | SI       |
@@ -68,7 +68,7 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 The "Key Names" column gives KeyName equivalencies relevant for many historic Terminals.
 If the Terminal supports the "kitty protocol", these are no longer conflated (see below.)
 
-| Key Names          | Character | Historic | Description   |
+| Key Names          | Codepoint | Historic | Description   |
 | ------------------ | --- | -------- | ------------- |
 | ^@ or ^2           |   0 | NUL      | Control+Space |
 | ^[ or ^3 or Escape |  27 | ESC      | Escape Key    |
@@ -79,7 +79,7 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 
 ## When "kitty protocol" is Enabled
 
-| KeyName  | Character | Difference                           |
+| KeyName  | Codepoint | Difference                           |
 | -------- | --- | ------------------------------------ |
 | ^H       |   8 | Distinct from Backspace              |
 | ^I       |   9 | Distinct from Tab                    |
