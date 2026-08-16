@@ -6,19 +6,19 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 
 ## Modifiers
 
-| Modifier   | DKH Prefix  | IBM PC             | Mac              | X11               | ISO              |
-| ---------- | ----------- | ------------------ | ---------------- | ----------------- | ---------------- |
-| None       |             |                    |                  | 0 None            | Level 1 Shift    |
-| Shift      | S-          | ⇧ Shift+           | ⇧ shift          | 1 ShiftMask       | Level 2 Shift    |
-| CapsLock   |             | Caps Lock          | caps lock        | 2 LockMask        |                  |
-| Control    | C- or ^     | Ctrl+              | ⌃ control        | 4 ControlMask     | ^                |
-| Mega       | M-          | Alt+               | ⌥ option         | 8 Alt (Mod1Mask)  |                  |
-| Micro      | m-          | ⎇ N/A             | ⎇ N/A            | 8 Mod1Mask (Meta) |                  |
-| NumLock    |             | NumLock            |                  | 16 Mod2Mask       |                  |
-| ScrollLock |             | ScrollLock         |                  | 32 Mod3Mask       |                  |
-| Super      | s-          | ❖/⊞ System         | ⌘ command        | 64 Mod4Mask       |                  |
-| Glyph      | G-          | AltGr+ (Right Alt) | N/A              | 128 Mod5Mask      | Level 3/4 Shift  |
-| Hyper      | H-          | Both Alts/Ctrls    | Both Option/Ctrl | Hyper_L/Hyper_R   |                  |
+| Modifier   | DKH Prefix  | IBM PC             | Mac              | kitty | X11 Mask or KeySym   | ISO Shift     |
+| ---------- | ----------- | ------------------ | ---------------- | ----- | -------------------- | ------------- |
+| None       |             |                    |                  |     0 | 0 None               | Level 1       |
+| Shift      | S-          | ⇧ Shift+           | ⇧ shift          |     1 | 1 ShiftMask          | Level 2       |
+| CapsLock   |             | Caps Lock          | caps lock        |    64 | 2 LockMask           |               |
+| Control    | C- or ^     | Ctrl+              | ⌃ control        |     4 | 4 ControlMask        |               |
+| Mega       | M-          | Alt+               | ⌥ option         |     2 | 8 Alt (Mod1Mask)     |               |
+| Micro      | m-          | ⎇ N/A             | ⎇ N/A            |    32 | 8 Mod1Mask (Meta)    |               |
+| NumLock    |             | NumLock            |                  |   128 | 16 Mod2Mask          |               |
+| ScrollLock |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
+| Super      | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
+| Glyph      | G-          | AltGr+ (Right Alt) | N/A              |       | 128 Mod5Mask         | Levels 3 & 4  |
+| Hyper      | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
 
 ## Special Keys without Control Codes
 
