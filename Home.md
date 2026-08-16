@@ -77,6 +77,9 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 | KeyName  | Difference                           |
 | -------- | ------------------------------------ |
+| ^H       | Distinct from Backspace              |
+| ^I       | Distinct from Tab                    |
+| ^M       | Distinct from Return                 |
 | ^`       | No longer a dead key or plain `      |
 | ^~       | Distinct from Unshifted ^`           |
 | ^1       | No longer a dead key or plain 1      |
