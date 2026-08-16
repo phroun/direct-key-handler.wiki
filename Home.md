@@ -10,7 +10,7 @@ Welcome to the direct-key-handler wiki!
 | --------- | ----- | ---------- | --------------------------------------- |
 | Space     |    32 | SPC        | Spacebar                                |
 | FDel      |  ~127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
-| Insert    |       |            | "Ins" on an IBM PC Compatible Keyboard  |
+| Insert      | N/A |            | "Ins" on an IBM PC Compatible Keyboard  |
 | Enter       | N/A |            | Numeric Keypad Enter                    |
 | Home        | N/A |            |                                         |
 | End         | N/A |            |                                         |
