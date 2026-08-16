@@ -6,45 +6,45 @@ Welcome to the direct-key-handler wiki!
 
 ## Special Keys without Control Codes
 
-| KeyName   | Dec   | Historic   | Description                             |
+| KeyName   | Character | Historic   | Description                             |
 | --------- | ----- | ---------- | --------------------------------------- |
 | Space     |    32 | SPC        | Spacebar                                |
 | FDel      |  ~127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
 | Insert    |       |            | "Ins" on an IBM PC Compatible Keyboard  |
-| Enter           | |            | Numeric Keypad Enter                    |
-| Home            | |            |                                         |
-| End             | |            |                                         |
-| PageUp          | |            |                                         |
-| PageDown        | |            |                                         |
-| Up              | Arrow Up     |                                         |
-| Down            | Arrow Down   |                                         |
-| Left            | Arrow Left   |                                         |
-| Right           | Arrow Right  |                                         |
-| CapsLock        | | |
-| ScrollLock      | | |
-| NumLock         | | Pad Lock |
-| PrintScreen     | | SysRq |
-| Pause           | | Break |
-| Menu            | | Context Menu Key |
-| F1 F2 F3 F4     | | Function Keys |
-| F5 F6 F7 F8     | | Function Keys |
-| F9 F10 F11 F12  | | Function Keys |
-| F13 F14 F15 F16 | | Extended Function Keys |
-| F17 F18 F19 F20 | | Extended Function Keys |
+| Enter       | N/A |            | Numeric Keypad Enter                    |
+| Home        | N/A |            |                                         |
+| End         | N/A |            |                                         |
+| PageUp      | N/A |            |                                         |
+| PageDown    | N/A |            |                                         |
+| Up          | N/A | Arrow Up     |                                         |
+| Down        | N/A | Arrow Down   |                                         |
+| Left        | N/A | Arrow Left   |                                         |
+| Right       | N/A | Arrow Right  |                                         |
+| CapsLock    | N/A |                        |
+| ScrollLock  | N/A |                        |
+| NumLock     | N/A | Pad Lock               |
+| PrintScreen | N/A | SysRq                  |
+| Pause       | N/A | Break                  |
+| Menu        | N/A | Context Menu Key       |
+| F1 F2 F3 F4     | N/A | Function Keys          |
+| F5 F6 F7 F8     | N/A | Function Keys          |
+| F9 F10 F11 F12  | N/A | Function Keys          |
+| F13 F14 F15 F16 | N/A | Extended Function Keys |
+| F17 F18 F19 F20 | N/A | Extended Function Keys |
 
-## Special Keys with Control Codes
+## Special Keys with Historic Control Key Equivalents
 
-| KeyName     | Same As | Dec | Historic | Description          |
-| ----------- | ------- | --- | -------- | -------------------- |
-| Backspace   | ^H ^8   |   8 | BS       |                      |
-| Tab         | ^I      |   9 | HT       |                      |
-| Return      | ^M      |  13 | CR       |                      |
-| Escape      | ^[      |  27 | ESC      |                      |
-| ^Backspace  |         | 127 | DEL      |                      |
+| KeyName     | Same As     | Character | Historic | Description          |
+| ----------- | ----------- | --- | -------- | -------------------- |
+| Backspace   | ^H ^8       |   8 | BS       | Some Newer Terminals Swap with Delete    |
+| Tab         | ^I          |   9 | HT       |                      |
+| Return      | ^M          |  13 | CR       |                      |
+| Escape      | ^[          |  27 | ESC      |                      |
+| Delete      | ^Backspace  | 127 | DEL      | Some Newer Terminals Swap with Backspace |
 
 ## Regular Control Codes
 
-| KeyName | Dec | Desc    |    | KeyName | Dec | Desc     |
+| KeyName | Character | Desc    |    | KeyName | Dec | Desc     |
 | ------- | --- | ------- | -- | ------- | --- | -------- |
 | ^A      |   1 | SOH     |    | ^N      |  14 | SO       |
 | ^B      |   2 | STX     |    | ^O      |  15 | SI       |
@@ -62,7 +62,7 @@ Welcome to the direct-key-handler wiki!
 
 ## Historic Numeric Key Control Codes
 
-| KeyName            | Dec | Historic | Description   |
+| KeyName            | Character | Historic | Description   |
 | ------------------ | --- | -------- | ------------- |
 | ^@ or ^2           |   0 | NUL      | Control+Space |
 | ^[ or ^3 or Escape |  27 | ESC      | Escape Key    |
@@ -73,7 +73,7 @@ Welcome to the direct-key-handler wiki!
 
 ## When "kitty protocol" is Enabled
 
-| KeyName  | Dec | Difference                           |
+| KeyName  | Character | Difference                           |
 | -------- | --- | ------------------------------------ |
 | ^H       |   8 | Distinct from Backspace              |
 | ^I       |   9 | Distinct from Tab                    |
