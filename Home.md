@@ -6,41 +6,41 @@ Welcome to the direct-key-handler wiki!
 
 ## Special Keys without Control Codes
 
-| KeyName   | Description                            |
-| --------- | -------------------------------------- |
-| Enter     | Numeric Keypad Enter                   |
-| Insert    | "Ins" on an IBM PC Compatible Keyboard |
-| FDel      | "Del" on an IBM PC Compatible Keyboard |
-| Home      | |
-| End       | |
-| PageUp    | |
-| PageDown  | |
-| Up        | Arrow Up     |
-| Down      | Arrow Down   |
-| Left      | Arrow Left   |
-| Right     | Arrow Right  |
-| CapsLock   | |
-| ScrollLock | |
-| NumLock    | |
-| PrintScreen | |
-| Pause       | |
-| Menu        | |
-| F1 F2 F3 F4 | |
-| F5 F6 F7 F8 | |
-| F9 F10 F11 F12 | |
-| F13 F14 F15 F16 | |
-| F17 F18 F19 F20 | |
+| KeyName   | Dec   | Historic   | Description                             |
+| --------- | ----- | ---------- | --------------------------------------- |
+| Space     |    32 | SPC        | Spacebar                                |
+| FDel      |  ~127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
+| Insert    |       |            | "Ins" on an IBM PC Compatible Keyboard  |
+| Enter           | |            | Numeric Keypad Enter                    |
+| Home            | |            |                                         |
+| End             | |            |                                         |
+| PageUp          | |            |                                         |
+| PageDown        | |            |                                         |
+| Up              | Arrow Up     |                                         |
+| Down            | Arrow Down   |                                         |
+| Left            | Arrow Left   |                                         |
+| Right           | Arrow Right  |                                         |
+| CapsLock        | | |
+| ScrollLock      | | |
+| NumLock         | | Pad Lock |
+| PrintScreen     | | SysRq |
+| Pause           | | Break |
+| Menu            | | Context Menu Key |
+| F1 F2 F3 F4     | | Function Keys |
+| F5 F6 F7 F8     | | Function Keys |
+| F9 F10 F11 F12  | | Function Keys |
+| F13 F14 F15 F16 | | Extended Function Keys |
+| F17 F18 F19 F20 | | Extended Function Keys |
 
 ## Special Keys with Control Codes
 
-| KeyName   | Dec | Historic | Description          |
-| --------- | --- | -------- | -------------------- |
-| Backspace |   8 | BS       |                      |
-| Tab       |   9 | HT       |                      |
-| Return    |  13 | CR       |                      |
-| Escape    |  27 | ESC      |                      |
-| Space     |  32 | SPC      |                      |
-| FDel      | 127 | DEL      |                      |
+| KeyName     | Same As | Dec | Historic | Description          |
+| ----------- | ------- | --- | -------- | -------------------- |
+| Backspace   | ^H ^8   |   8 | BS       |                      |
+| Tab         | ^I      |   9 | HT       |                      |
+| Return      | ^M      |  13 | CR       |                      |
+| Escape      | ^[      |  27 | ESC      |                      |
+| ^Backspace  |         | 127 | DEL      |                      |
 
 ## Regular Control Codes
 
