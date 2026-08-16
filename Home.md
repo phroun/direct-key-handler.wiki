@@ -4,46 +4,43 @@ Welcome to the direct-key-handler wiki!
 
 ## Special Key Names
 
-Escape = ESC (27)
+## Special Keys without Control Codes
 
-Tab = TAB (9)
+| KeyName   | Description                            |
+| --------- | -------------------------------------- |
+| Enter     | Numeric Keypad Enter                   |
+| Insert    | "Ins" on an IBM PC Compatible Keyboard |
+| FDel      | "Del" on an IBM PC Compatible Keyboard |
+| Home      | |
+| End       | |
+| PageUp    | |
+| PageDown  | |
+| Up        | Arrow Up     |
+| Down      | Arrow Down   |
+| Left      | Arrow Left   |
+| Right     | Arrow Right  |
+| CapsLock   | |
+| ScrollLock | |
+| NumLock    | |
+| PrintScreen | |
+| Pause       | |
+| Menu        | |
+| F1 F2 F3 F4 | |
+| F5 F6 F7 F8 | |
+| F9 F10 F11 F12 | |
+| F13 F14 F15 F16 | |
+| F17 F18 F19 F20 | |
 
-Space = SPC (32)
+## Special Keys with Control Codes
 
-Backspace = BS (8)
-
-Delete = DEL (127)
-
-Return = CR (13)
-
-Enter = Numeric Keypad Enter
-
-Insert = "Ins" on an IBM PC Compatible Keyboard
-
-FDel = "Del" on an IBM PC Compatible Keyboard
-
-Home, End, PageUp, PageDown
-
-Up, Down, Left, Right
-
-CapsLock, ScrollLock, NumLock
-
-PrintScreen, Pause
-
-Menu
-
-F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12
-
-F13 F14 F15 F16 F17 F18 F19 F20
-
-## Special Key Control Codes
-
-| KeyName  | Dec | Historic | Description   |
-| -------- | --- | -------- | ------------- |
-| back     |   8 | BS       |               |
-| tab      |   9 | HT       |               |
-| return   |  13 | CR       |               |
-| esc      |  27 | ESC      |               |
+| KeyName   | Dec | Historic | Description          |
+| --------- | --- | -------- | -------------------- |
+| Backspace |   8 | BS       |                      |
+| Tab       |   9 | HT       |                      |
+| Return    |  13 | CR       |                      |
+| Escape    |  27 | ESC      |                      |
+| Space     |  32 | SPC      |                      |
+| FDel      | 127 | DEL      |                      |
 
 ## Regular Control Codes
 
@@ -65,14 +62,14 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 ## Historic Numeric Key Control Codes
 
-| KeyName         | Dec | Historic | Description   |
-| --------------- | --- | -------- | ------------- |
-| ^@ or ^2        |   0 | NUL      | Control+Space |
-| ^[ or ^3 or esc |  27 | ESC      | Escape Key    |
-| ^\ or ^4        |  28 | FS       |               |
-| ^] or ^5        |  29 | GS       |               |
-| ^^ or ^6        |  30 | RS       |               |
-| ^_ or ^7        |  31 | US       |               |
+| KeyName            | Dec | Historic | Description   |
+| ------------------ | --- | -------- | ------------- |
+| ^@ or ^2           |   0 | NUL      | Control+Space |
+| ^[ or ^3 or Escape |  27 | ESC      | Escape Key    |
+| ^\ or ^4           |  28 | FS       |               |
+| ^] or ^5           |  29 | GS       |               |
+| ^^ or ^6           |  30 | RS       |               |
+| ^_ or ^7           |  31 | US       |               |
 
 ## When "kitty protocol" is Enabled
 
