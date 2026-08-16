@@ -43,6 +43,7 @@ F13 F14 F15 F16 F17 F18 F19 F20
 | back     |   8 | BS       |               |
 | tab      |   9 | HT       |               |
 | return   |  13 | CR       |               |
+| esc      |  27 | ESC      |               |
 
 ## Regular Control Codes
 
@@ -64,14 +65,14 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 ## Historic Numeric Key Control Codes
 
-| KeyName  | Dec | Historic | Description   |
-| -------- | --- | -------- | ------------- |
-| ^@ or ^2 |   0 | NUL      | Control+Space |
-| ^[ or ^3 |  27 | ESC      | Escape Key    |
-| ^\ or ^4 |  28 | FS       |               |
-| ^] or ^5 |  29 | GS       |               |
-| ^^ or ^6 |  30 | RS       |               |
-| ^_ or ^7 |  31 | US       |               |
+| KeyName         | Dec | Historic | Description   |
+| --------------- | --- | -------- | ------------- |
+| ^@ or ^2        |   0 | NUL      | Control+Space |
+| ^[ or ^3 or esc |  27 | ESC      | Escape Key    |
+| ^\ or ^4        |  28 | FS       |               |
+| ^] or ^5        |  29 | GS       |               |
+| ^^ or ^6        |  30 | RS       |               |
+| ^_ or ^7        |  31 | US       |               |
 
 ## When "kitty protocol" is Enabled
 
