@@ -51,9 +51,23 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 ## Regular Control Codes
 
-| ^A = SOH (1)   | ^B = STX (2)   | ^C = ETX (3)   | ^D = EOT (4)  | ^E = ENQ (5)   | ^F = ACK (6)      | ^G = BEL (7)   |
-| ^J = LF (10)   | ^K = VT (11)      | ^L = FF (12)   |                    |
-| ^N = SO (14)   | ^O = SI (15)      | ^P = DLE (16)  | ^Q = DC1 XON (17)  |
+| KeyName | Dec | Desc    |  | KeyName | Dec | Desc    |
+|---------|-----|---------|--|---------|---------------|
+| ^A      |   1 | SOH     |  | ^N      |  14 | SO      |
+| ^B      |   2 | STX     |  | ^O      |  15 | SI      |
+| ^C      |   3 | ETX     |
+| ^D      |   4 | EOT     |
+| ^E      |   5 | ENQ     |
+| ^F      |   6 | ACK     |
+| ^G      |   7 | BEL     |
+|         |   8 |         |
+|         |   9 |         |
+| ^J      |  10 | LF      |
+| ^K      |  11 | VT      |
+| ^L      |  12 | FF      |
+|         |  13 |         |
+
+ || ^P = DLE (16)  | ^Q = DC1 XON (17)  |
 | ^R = DC2 (18)  | ^S = DC3 XOFF (19) | ^T = DC4 (20)  | ^U = NAK (21)      |
 | ^V = SYN (22)     | ^W = ETB (23) | ^X = CAN (24)      | ^Y = EM (25)  |
 | ^Z = SUB (26)  |
