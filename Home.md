@@ -20,6 +20,8 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | Glyph      | G-          | AltGr+ (Right Alt) | N/A              |       | 128 Mod5Mask         | Levels 3 & 4  |
 | Hyper      | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
 
+Canonical Spelling Order: C-G-M-m-S-s-H-^KeyName, but when "G-" is used, the Glyph itself is given in place of the ordinary KeyName.
+
 ## Special Keys without Control Codes
 
 | KeyName   | Codepoint | Historic   | Description                             |
