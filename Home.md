@@ -36,18 +36,13 @@ F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12
 
 F13 F14 F15 F16 F17 F18 F19 F20
 
-## Special Control Codes
+## Special Key Control Codes
 
-^H = BS (8)
-^I = HT TAB (9)
-^M = CR (13)
-
-^@ = ^2 = NUL (0)
-^[ = ^3 = ESC (27)
-^\ = ^4 = FS (28)
-^] = ^5 = GS (29)
-^^ = ^6 = RS (30)
-^_ = ^7 = US (31)
+| KeyName  | Dec | Historic | Description   |
+| -------- | --- | -------- | ------------- |
+| back     |   8 | BS       |               |
+| tab      |   9 | HT       |               |
+| return   |  13 | CR       |               |
 
 ## Regular Control Codes
 
@@ -67,18 +62,32 @@ F13 F14 F15 F16 F17 F18 F19 F20
 | ^L      |  12 | FF      |    | ^Y      |  25 | EM       |
 |         |  13 |         |    | ^Z      |  26 | SUB      |
 
+## Historic Numeric Key Control Codes
+
+| KeyName  | Dec | Historic | Description   |
+| -------- | --- | -------- | ------------- |
+| ^@ or ^2 |   0 | NUL      | Control+Space |
+| ^[ or ^3 |  27 | ESC      | Escape Key    |
+| ^\ or ^4 |  28 | FS       |               |
+| ^] or ^5 |  29 | GS       |               |
+| ^^ or ^6 |  30 | RS       |               |
+| ^_ or ^7 |  31 | US       |               |
+
 ## When "kitty protocol" is Enabled
 
-^` = No longer a dead key or plain `
-^~ = Distinct from Unshifted ^`
-^1 = No longer a dead key or plain 1
-^2 ^3 ^4 ^5 ^6 ^7 = Distinct from their Shifted Versions
-^8 = Distinct from BS (8)
-^9 = No longer a dead key or plain 9
-^0 = No longer a dead key or plain 0
-^- = Distinct from Shifted ^_
-^= = No longer a dead key or plain =
-^; ^' ^, ^. = No longer dead keys or plain symbols
-^/ = Distinct from Shifted ^? and ^_
-^? = Distinct from Unshifted ^/ and Shifted ^_
-
+| KeyName  | Difference                           |
+| -------- | ------------------------------------ |
+| ^`       | No longer a dead key or plain `      |
+| ^~       | Distinct from Unshifted ^`           |
+| ^1       | No longer a dead key or plain 1      |
+| ^2 ^3 ^4 | Distinct from their Shifted Versions |
+| ^5 ^6 ^7 | Distinct from their Shifted Versions |
+| ^8       | Distinct from BS (8)                 |
+| ^9       | No longer a dead key or plain 9      |
+| ^0       | No longer a dead key or plain 0      |
+| ^-       | Distinct from Shifted ^_             |
+| ^=       | No longer a dead key or plain        |
+| ^; ^'    | No longer dead keys or plain symbols |
+| ^, ^.    | No longer dead keys or plain symbols |
+| ^/       | Distinct from Shifted ^? and ^_      |
+| ^?       | Distinct from Unshifted ^/ and Shifted ^_ |
