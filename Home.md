@@ -51,26 +51,21 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 ## Regular Control Codes
 
-| KeyName | Dec | Desc    |    | KeyName | Dec | Desc    |
-| ------- | --- | ------- | -- | ------- | --- | --------|
-| ^A      |   1 | SOH     |    | ^N      |  14 | SO      |
-| ^B      |   2 | STX     |    | ^O      |  15 | SI      |
-| ^C      |   3 | ETX     |
-| ^D      |   4 | EOT     |
-| ^E      |   5 | ENQ     |
-| ^F      |   6 | ACK     |
-| ^G      |   7 | BEL     |
-|         |   8 |         |
-|         |   9 |         |
-| ^J      |  10 | LF      |
-| ^K      |  11 | VT      |
-| ^L      |  12 | FF      |
-|         |  13 |         |
-
- || ^P = DLE (16)  | ^Q = DC1 XON (17)  |
-| ^R = DC2 (18)  | ^S = DC3 XOFF (19) | ^T = DC4 (20)  | ^U = NAK (21)      |
-| ^V = SYN (22)     | ^W = ETB (23) | ^X = CAN (24)      | ^Y = EM (25)  |
-| ^Z = SUB (26)  |
+| KeyName | Dec | Desc    |    | KeyName | Dec | Desc     |
+| ------- | --- | ------- | -- | ------- | --- | -------- |
+| ^A      |   1 | SOH     |    | ^N      |  14 | SO       |
+| ^B      |   2 | STX     |    | ^O      |  15 | SI       |
+| ^C      |   3 | ETX     |    | ^P      |  16 | DLE      |
+| ^D      |   4 | EOT     |    | ^Q      |  17 | DC1 XON  |
+| ^E      |   5 | ENQ     |    | ^R      |  18 | DC2      |
+| ^F      |   6 | ACK     |    | ^S      |  19 | DC3 XOFF |
+| ^G      |   7 | BEL     |    | ^T      |  20 | DC4      |
+|         |   8 |         |    | ^U      |  21 | NAK      |
+|         |   9 |         |    | ^V      |  22 | SYN      |
+| ^J      |  10 | LF      |    | ^W      |  23 | ETB      |
+| ^K      |  11 | VT      |    | ^X      |  24 | CAN      |
+| ^L      |  12 | FF      |    | ^Y      |  25 | EM       |
+|         |  13 |         |    | ^Z      |  26 | SUB      |
 
 ## When "kitty protocol" is Enabled
 
