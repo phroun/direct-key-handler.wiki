@@ -34,6 +34,9 @@ Welcome to the direct-key-handler wiki!
 
 ## Special Keys with Historic Control Key Equivalents
 
+The "Same As" column gives equivalencies relevant for many historic Terminals.
+If the Terminal supports the "kitty protocol", these are no longer conflated (see below.)
+
 | KeyName     | Same As     | Character | Historic | Description          |
 | ----------- | ----------- | --- | -------- | -------------------- |
 | Backspace   | ^H ^8       |   8 | BS       | Some Newer Terminals Swap with Delete    |
@@ -53,16 +56,19 @@ Welcome to the direct-key-handler wiki!
 | ^E      |   5 | ENQ     |    | ^R      |  18 | DC2      |
 | ^F      |   6 | ACK     |    | ^S      |  19 | DC3 XOFF |
 | ^G      |   7 | BEL     |    | ^T      |  20 | DC4      |
-|         |   8 |         |    | ^U      |  21 | NAK      |
-|         |   9 |         |    | ^V      |  22 | SYN      |
+| See Above |   8 | BS    |    | ^U      |  21 | NAK      |
+| See Above |   9 | HT    |    | ^V      |  22 | SYN      |
 | ^J      |  10 | LF      |    | ^W      |  23 | ETB      |
 | ^K      |  11 | VT      |    | ^X      |  24 | CAN      |
 | ^L      |  12 | FF      |    | ^Y      |  25 | EM       |
-|         |  13 |         |    | ^Z      |  26 | SUB      |
+| See Above |  13 | CR    |    | ^Z      |  26 | SUB      |
 
 ## Historic Numeric Key Control Codes
 
-| KeyName            | Character | Historic | Description   |
+The "Key Names" column gives KeyName equivalencies relevant for many historic Terminals.
+If the Terminal supports the "kitty protocol", these are no longer conflated (see below.)
+
+| Key Names          | Character | Historic | Description   |
 | ------------------ | --- | -------- | ------------- |
 | ^@ or ^2           |   0 | NUL      | Control+Space |
 | ^[ or ^3 or Escape |  27 | ESC      | Escape Key    |
@@ -78,17 +84,17 @@ Welcome to the direct-key-handler wiki!
 | ^H       |   8 | Distinct from Backspace              |
 | ^I       |   9 | Distinct from Tab                    |
 | ^M       |  13 | Distinct from Return                 |
-| ^`       |     | No longer a dead key or plain `      |
-| ^~       |     | Distinct from Unshifted ^`           |
-| ^1       |     | No longer a dead key or plain 1      |
-| ^2 ^3 ^4 |     | Distinct from their Shifted Versions |
-| ^5 ^6 ^7 |     | Distinct from their Shifted Versions |
-| ^8       |     | Distinct from BS (8)                 |
-| ^9       |     | No longer a dead key or plain 9      |
-| ^0       |     | No longer a dead key or plain 0      |
-| ^-       |     | Distinct from Shifted ^_             |
-| ^=       |     | No longer a dead key or plain        |
-| ^; ^'    |     | No longer dead keys or plain symbols |
-| ^, ^.    |     | No longer dead keys or plain symbols |
-| ^/       |     | Distinct from Shifted ^? and ^_      |
-| ^?       |     | Distinct from Unshifted ^/ and Shifted ^_ |
+| ^`       | N/A | No longer a dead key or plain `      |
+| ^~       | N/A | Distinct from Unshifted ^`           |
+| ^1       | N/A | No longer a dead key or plain 1      |
+| ^2 ^3 ^4 | N/A | Distinct from their Shifted Versions |
+| ^5 ^6 ^7 | N/A | Distinct from their Shifted Versions |
+| ^8       | N/A | Distinct from BS (8)                 |
+| ^9       | N/A | No longer a dead key or plain 9      |
+| ^0       | N/A | No longer a dead key or plain 0      |
+| ^-       | N/A | Distinct from Shifted ^_             |
+| ^=       | N/A | No longer a dead key or plain        |
+| ^; ^'    | N/A | No longer dead keys or plain symbols |
+| ^, ^.    | N/A | No longer dead keys or plain symbols |
+| ^/       | N/A | Distinct from Shifted ^? and ^_      |
+| ^?       | N/A | Distinct from Unshifted ^/ and Shifted ^_ |
