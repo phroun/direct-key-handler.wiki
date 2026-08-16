@@ -75,22 +75,22 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 ## When "kitty protocol" is Enabled
 
-| KeyName  | Difference                           |
-| -------- | ------------------------------------ |
-| ^H       | Distinct from Backspace              |
-| ^I       | Distinct from Tab                    |
-| ^M       | Distinct from Return                 |
-| ^`       | No longer a dead key or plain `      |
-| ^~       | Distinct from Unshifted ^`           |
-| ^1       | No longer a dead key or plain 1      |
-| ^2 ^3 ^4 | Distinct from their Shifted Versions |
-| ^5 ^6 ^7 | Distinct from their Shifted Versions |
-| ^8       | Distinct from BS (8)                 |
-| ^9       | No longer a dead key or plain 9      |
-| ^0       | No longer a dead key or plain 0      |
-| ^-       | Distinct from Shifted ^_             |
-| ^=       | No longer a dead key or plain        |
-| ^; ^'    | No longer dead keys or plain symbols |
-| ^, ^.    | No longer dead keys or plain symbols |
-| ^/       | Distinct from Shifted ^? and ^_      |
-| ^?       | Distinct from Unshifted ^/ and Shifted ^_ |
+| KeyName  | Dec | Difference                           |
+| -------- | --- | ------------------------------------ |
+| ^H       |   8 | Distinct from Backspace              |
+| ^I       |   9 | Distinct from Tab                    |
+| ^M       |  13 | Distinct from Return                 |
+| ^`       |     | No longer a dead key or plain `      |
+| ^~       |     | Distinct from Unshifted ^`           |
+| ^1       |     | No longer a dead key or plain 1      |
+| ^2 ^3 ^4 |     | Distinct from their Shifted Versions |
+| ^5 ^6 ^7 |     | Distinct from their Shifted Versions |
+| ^8       |     | Distinct from BS (8)                 |
+| ^9       |     | No longer a dead key or plain 9      |
+| ^0       |     | No longer a dead key or plain 0      |
+| ^-       |     | Distinct from Shifted ^_             |
+| ^=       |     | No longer a dead key or plain        |
+| ^; ^'    |     | No longer dead keys or plain symbols |
+| ^, ^.    |     | No longer dead keys or plain symbols |
+| ^/       |     | Distinct from Shifted ^? and ^_      |
+| ^?       |     | Distinct from Unshifted ^/ and Shifted ^_ |
