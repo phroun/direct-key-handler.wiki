@@ -4,9 +4,21 @@ Welcome to the direct-key-handler wiki!
 
 A key chord token is a combination of optional modifier prefixes plus a base KeyName.
 
-| Modifier | Prefix | IBM PC | Mac |
-| -------- | ------ | ------ | --- |
-| Shift    |
+## Modifiers
+
+| Modifier   | DKH Prefix  | IBM PC             | Mac              | X11               | ISO              |
+| ---------- | ----------- | ------------------ | ---------------- | ----------------- | ---------------- |
+| None       |             |                    |                  | 0 None            | Level 1 Shift    |
+| Shift      | S-          | ⇧ Shift+           | ⇧ shift          | 1 ShiftMask       | Level 2 Shift    |
+| CapsLock   |             | Caps Lock          | caps lock        | 2 LockMask        |                  |
+| Control    | C- or ^     | Ctrl+              | ⌃ control        | 4 ControlMask     | ^                |
+| Mega       | M-          | Alt+               | ⌥ option         | 8 Alt (Mod1Mask)  |                  |
+| Micro      | m-          | ⎇ N/A             | ⎇ N/A            | 8 Mod1Mask (Meta) |                  |
+| NumLock    |             | NumLock            |                  | 16 Mod2Mask       |                  |
+| ScrollLock |             | ScrollLock         |                  | 32 Mod3Mask       |                  |
+| Super      | s-          | ❖/⊞ System         | ⌘ command        | 64 Mod4Mask       |                  |
+| Glyph      | G-          | AltGr+ (Right Alt) | N/A              | 128 Mod5Mask      | Level 3/4 Shift  |
+| Hyper      | H-          | Both Alts/Ctrls    | Both Option/Ctrl | Hyper_L/Hyper_R   |                  |
 
 ## Special Keys without Control Codes
 
