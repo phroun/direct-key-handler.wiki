@@ -20,14 +20,34 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | Glyph      | G-          | AltGr+ (Right Alt) | N/A              |       | 128 Mod5Mask         | Levels 3 & 4  |
 | Hyper      | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
 
-Canonical Spelling Order: C-G-M-m-S-s-H-^KeyName, but when "G-" is used, the Glyph itself is given in place of the ordinary KeyName.
+Canonical Spelling Order: C-G-M-m-S-s-H-^KeyName, but when "G-" is used, the Glyph (provided by the host OS) itself is given in place of the ordinary KeyName.
+
+## Regular Keys
+
+|       | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 |
+| ----- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Row-2 |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = |    |
+| Row-1 |    |  q |  w |  e |  r |  t |  y |  u |  i |  o |  p |  [ |  ] | \\ |
+| Row-H |    |  a |  s |  d |  f |  g |  h |  j |  k |  l |  ; |  ' |    |    |
+| Row+1 |    |  z |  x |  c |  v |  b |  n |  m |  , |  . |  / |    |    |    |
+
+## Shifted Keys
+
+|       | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 |
+| ----- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |    |
+| Row-2 |  ~ |  ! |  @ |  # |  $ |  % |  ^ |  & |  * |  ( |  ) |  _ |  + |    |
+| Row-1 |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
+| Row-H |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " |    |    |
+| Row+1 |    |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? |    |    |    |
+
+When a Shifted Key is in a chord, its shifted symbol takes the place of the "S-" modifier prefix.
 
 ## Special Keys without Control Codes
 
 | KeyName   | Codepoint | Historic   | Description                             |
 | --------- | ----- | ---------- | --------------------------------------- |
 | Space     |    32 | SPC        | Spacebar                                |
-| FDel      |  ~127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
+| FDel      |  ≈127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
 | Insert      | N/A |            | "Ins" on an IBM PC Compatible Keyboard  |
 | Enter       | N/A |            | Numeric Keypad Enter                    |
 | Home        | N/A |            |                                         |
@@ -86,16 +106,16 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 The "Key Names" column gives KeyName equivalencies relevant for many historic Terminals.
 If the Terminal supports the "kitty protocol", these are no longer conflated (see below.)
 
-| Key Names          | Codepoint | Historic | Description   |
-| ------------------ | --- | -------- | ------------- |
-| ^@ or ^2           |   0 | NUL      | Control+Space |
-| ^[ or ^3 or Escape |  27 | ESC      | Escape Key    |
-| ^\ or ^4           |  28 | FS       |               |
-| ^] or ^5           |  29 | GS       |               |
-| ^^ or ^6           |  30 | RS       |               |
-| ^_ or ^7           |  31 | US       |               |
+| Key Names | Conflated With  | Codepoint | Historic | Description   |
+| --------- | --------------- | --------- | -------- | ------------- |
+| ^@        | ^Space or ^2    |         0 | NUL      | Control+Space |
+| Escape    | ^[ or ^3        |        27 | ESC      | Escape Key    |
+| ^\        | ^4              |        28 | FS       |               |
+| ^]        | ^5              |        29 | GS       |               |
+| ^^        | ^6              |        30 | RS       |               |
+| ^_        | ^/ or ^7        |        31 | US       |               |
 
-## When "kitty protocol" is Enabled
+## Additional Keys when "kitty protocol" is Enabled
 
 | KeyName  | Codepoint | Difference                           |
 | -------- | --- | ------------------------------------ |
