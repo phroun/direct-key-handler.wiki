@@ -67,21 +67,21 @@ Diagram for quick reference, but check facts below.
 | End         | N/A |            |                                         |
 | PageUp      | N/A |            |                                         |
 | PageDown    | N/A |            |                                         |
-| Up          | N/A | Arrow Up     |                                         |
-| Down        | N/A | Arrow Down   |                                         |
-| Left        | N/A | Arrow Left   |                                         |
-| Right       | N/A | Arrow Right  |                                         |
-| CapsLock    | N/A |                        |
-| ScrollLock  | N/A |                        |
-| NumLock     | N/A | Pad Lock               |
-| PrintScreen | N/A | SysRq                  |
-| Pause       | N/A | Break                  |
-| Menu        | N/A | Context Menu Key       |
-| F1 F2 F3 F4     | N/A | Function Keys          |
-| F5 F6 F7 F8     | N/A | Function Keys          |
-| F9 F10 F11 F12  | N/A | Function Keys          |
-| F13 F14 F15 F16 | N/A | Extended Function Keys |
-| F17 F18 F19 F20 | N/A | Extended Function Keys |
+| Up          | N/A |            | Arrow Up                                |
+| Down        | N/A |            | Arrow Down                              |
+| Left        | N/A |            | Arrow Left                              |
+| Right       | N/A |            | Arrow Right                             |
+| CapsLock    | N/A |            |            |
+| ScrollLock  | N/A |            |            |
+| NumLock     | N/A |            | Pad Lock               |
+| PrintScreen | N/A |            | SysRq                  |
+| Pause       | N/A |            | Break                  |
+| Menu        | N/A |            | Context Menu Key       |
+| F1 F2 F3 F4     | N/A |        | Function Keys          |
+| F5 F6 F7 F8     | N/A |        | Function Keys          |
+| F9 F10 F11 F12  | N/A |        | Function Keys          |
+| F13 F14 F15 F16 | N/A |        | Extended Function Keys |
+| F17 F18 F19 F20 | N/A |        | Extended Function Keys |
 
 ## Special Keys with Historic Control Key Equivalents
 
