@@ -51,10 +51,10 @@ F13 F14 F15 F16 F17 F18 F19 F20
 
 ## Regular Control Codes
 
-| KeyName | Dec | Desc    |  | KeyName | Dec | Desc    |
-|---------|-----|---------|--|---------|---------------|
-| ^A      |   1 | SOH     |  | ^N      |  14 | SO      |
-| ^B      |   2 | STX     |  | ^O      |  15 | SI      |
+| KeyName | Dec | Desc    |    | KeyName | Dec | Desc    |
+| ------- | --- | ------- | -- | ------- | --- | --------|
+| ^A      |   1 | SOH     |    | ^N      |  14 | SO      |
+| ^B      |   2 | STX     |    | ^O      |  15 | SI      |
 | ^C      |   3 | ETX     |
 | ^D      |   4 | EOT     |
 | ^E      |   5 | ENQ     |
