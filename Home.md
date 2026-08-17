@@ -6,21 +6,25 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 
 ## Modifiers
 
-| Modifier   | DKH Prefix  | IBM PC             | Mac              | kitty | X11 Mask or KeySym   | ISO Shift     |
-| ---------- | ----------- | ------------------ | ---------------- | ----- | -------------------- | ------------- |
-| None       |             |                    |                  |     0 | 0 None               | Level 1       |
-| Shift      | S-          | ⇧ Shift+           | ⇧ shift          |     1 | 1 ShiftMask          | Level 2       |
-| CapsLock   |             | Caps Lock          | caps lock        |    64 | 2 LockMask           |               |
-| Control    | C- or ^     | Ctrl+              | ⌃ control        |     4 | 4 ControlMask        |               |
-| Mega       | M-          | Alt+               | ⌥ option         |     2 | 8 Alt (Mod1Mask)     |               |
-| Micro      | m-          | ⎇ N/A             | ⎇ N/A            |    32 | 8 Mod1Mask (Meta)    |               |
-| NumLock    |             | NumLock            |                  |   128 | 16 Mod2Mask          |               |
-| ScrollLock |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
-| Super      | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
-| Glyph      | G-          | AltGr+ (Right Alt) | N/A              |       | 128 Mod5Mask         | Levels 3 & 4  |
-| Hyper      | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
+| Modifier    | DKH Prefix  | IBM PC             | Mac              | kitty | X11 Mask or KeySym   | ISO Shift     |
+| ----------- | ----------- | ------------------ | ---------------- | ----- | -------------------- | ------------- |
+| None        |             |                    |                  |     0 | 0 None               | Level 1       |
+| Shift       | S-          | ⇧ Shift+           | ⇧ shift          |     1 | 1 ShiftMask          | Level 2       |
+| CapsLock    |             | Caps Lock          | caps lock        |    64 | 2 LockMask           |               |
+| Control     | C- or ^     | Ctrl+              | ⌃ control        |     4 | 4 ControlMask        |               |
+| Mega        | M-          | Alt+               | ⌥ option         |     2 | 8 Alt (Mod1Mask)     |               |
+| Micro       | m-          | ⎇ N/A             | ⎇ N/A            |    32 | 8 Mod1Mask (Meta)    |               |
+| NumLock     |             | NumLock            |                  |   128 | 16 Mod2Mask          |               |
+| ScrollLock  |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
+| Super       | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
+| Glyph       | G-          | AltGr+ (Right Alt) | N/A              |       | 128 Mod5Mask         | Levels 3 & 4  |
+| Hyper       | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
+| KanaLock    |             |                    |                  |       |                      |               |
+| HangulLock  |             |                    |                  |       |                      |               |
+| Pad         | P-          | Numeric Keypad     | Numeric Keypad   |       |                      |               |
+| Pad Archaic | p-          |                    | N/A              |       |                      |               |
 
-Canonical Spelling Order: C-G-M-m-S-s-H-^KeyName, but when "G-" is used, the Glyph (provided by the host OS) itself is given in place of the ordinary KeyName.
+Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the Glyph (provided by the host OS) itself is given in place of the ordinary KeyName.
 
 ## Regular Keys
 
@@ -52,12 +56,13 @@ Diagram for quick reference, but check facts below.
 |       | -6    | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 |  +7 |  +8 |
 | ----- | ----- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --- | --- |
 | Row-3 | Ecape | F1 | F2 | F3 | F4 |    | F5 | F6 | F7 | F8 |    | F9 | F10 | F11 | F12 |
-| Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Delete |
+| Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Yen | Delete |
 | Row-1 | Tab   |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
-| Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " |    | Return |
-| Row+1 |  S-   |    |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Up |    |  S-    |
-| Row+2 | (fn)  |  ^ | M- | s- |    |   | Space |  |    | s- | G- | Left | Down | Right |  |
-
+| Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " | Zig | Return |
+| Row+1 |  S-   | Zag |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Up | Ro |  S-    |
+| Row+2 | (fn)  |  ^ | M- | s- |     | Space |   |   | s- | G- | Left | Down | Right |  |
+| Row+2J |      |    |    | Muhenkan | Space | KanaLock | Henkan |      |      |        |  |
+| Row+2K |      |    |    |    Hanja | Space | HangulLock |      |      |      |        |   |
 ## Special Keys without Control Codes
 
 | KeyName   | Codepoint | Historic   | Description                             |
@@ -68,6 +73,7 @@ Diagram for quick reference, but check facts below.
 | Enter       | N/A |            | Numeric Keypad Enter                    |
 | Home        | N/A |            |                                         |
 | End         | N/A |            |                                         |
+| Zig         | N/A |            | ISO-
 | PageUp      | N/A |            |                                         |
 | PageDown    | N/A |            |                                         |
 | Up          | N/A |            | Arrow Up                                |
