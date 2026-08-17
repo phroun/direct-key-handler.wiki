@@ -17,7 +17,7 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | NumLock     |             | NumLock            |                  |   128 | 16 Mod2Mask          |               |
 | ScrollLock  |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
 | Super       | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
-| Glyph       | G-          | AltGr+ (Right Alt) | N/A              |       | 128 Mod5Mask         | Levels 3 & 4  |
+| Glyph       | G-          | AltGr+ (Right Alt) | N/A              |  256* | 128 Mod5Mask         | Levels 3 & 4  |
 | Hyper       | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
 | KanaLock    |             |                    |                  |       |                      |               |
 | HangulLock  |             |                    |                  |       |                      |               |
@@ -25,6 +25,8 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | Pad Archaic | p-          |                    | N/A              |       |                      |               |
 
 Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the Glyph (provided by the host OS) itself is given in place of the ordinary KeyName.
+
+* We accept a kitty protocol unofficial extension where kitty modifier bitmask 256 indicates an AltGr shifted character.
 
 ## Regular Keys
 
