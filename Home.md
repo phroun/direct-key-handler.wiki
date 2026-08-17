@@ -70,13 +70,22 @@ Diagram for quick reference, but check facts below.
 
 ## The Numeric Keypad
 
-| NmLk Off: |  Col 1    | Col 2   | Col 3      | Col 4   |    | On:   | Col 1 | Col 2  | Col 3 | Col 4    |
-| --------- | --------- | ------- | ---------- | ------- | -- | ------| ----- | ------ | ----- | -------- |
-| Row-2     |  P-=      | P-/     | P-*        | P-Minus |    | Row-2 | P-=   |  P-/   | P-*   | P-Minus  |
-| Row-1     |  P-Home   | P-Up    | P-PageUp   | P-Plus  |    | Row-1 | P-7   |  P-8   | P-9   | P-Plus   |
-| Row-H     |  P-Left   | P-Begin | P-Right    | p-,     |    | Row-H | P-4   |  P-5   | P-6   | p-,      |
-| Row+1     |  P-End    | P-Down  | P-PageDown | p-=     |    | Row+1 | P-1   |  P-2   | P-3   | p-=      |
-| Row+2     |  P-Insert |         | P-Delete   | P-Enter |    | Row+2 | P-0   |  P-,   | P-.   | P-Enter  |
+The status of NumLock determines whether the keypad is in Application Mode (off) or Numeric Mode (On):
+
+| Off:  |  Col 1    | Col 2   | Col 3      | Col 4   |    | On:   | Col 1 | Col 2  | Col 3 | Col 4    |
+| ----- | --------- | ------- | ---------- | ------- | -- | ------| ----- | ------ | ----- | -------- |
+| Row-2 |  P-=      | P-/     | P-*        | P-Minus |    | Row-2 | P-=   |  P-/   | P-*   | P-Minus  |
+| Row-1 |  P-Home   | P-Up    | P-PageUp   | P-Plus  |    | Row-1 | P-7   |  P-8   | P-9   | P-Plus   |
+| Row-H |  P-Left   | P-Begin | P-Right    | p-,     |    | Row-H | P-4   |  P-5   | P-6   | p-,      |
+| Row+1 |  P-End    | P-Down  | P-PageDown | p-=     |    | Row+1 | P-1   |  P-2   | P-3   | p-=      |
+| Row+2 |  P-Insert | P-,     | P-Delete   | P-Enter |    | Row+2 | P-0   |  P-,   | P-.   | P-Enter  |
+
+The "P-" and "p-" prefixes fallback to each other unless they are separately bound.
+
+    - "P-," is a bottom row separator comma from PC98.
+    - "p-," is the separato comma above Enter on the DEC LK201 and AS-400, and a comma in the same position is on some modern USB keypads.
+    - "P-=" is the equal sign on the top row of the Numeric Keypad.
+    - "p-=" is the equal sign above KeyPad enter on the AS-400.
 
 ## Special Keys without Control Codes
 
@@ -91,7 +100,7 @@ Diagram for quick reference, but check facts below.
 | End         | N/A |              |                                          |
 | Zig         | N/A |              | ISO Extra Key Left of Return             |
 | Zag         | N/A |              | ISO Extra Key Left of Z                  |
-| Yen         | N/A |              |                                          |
+| Yen         | N/A |              | JIS Extra Key Between "=" and Delete     |
 | Ro          | N/A |              | JIS Extra Key Left of Right Shift        |
 | Henkan      | N/A |              | JIS Convert Phonetic Hiragana into Kanji |
 | Muhenkan    | N/A |              | JIS Disable Convert to Kanji             |
