@@ -53,9 +53,9 @@ KeyNames are given for each appliacble Row / Column location:
 
 Diagram for quick reference, but check facts below.
 
-|       | -6    | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 |  +7 |  +8 |
-| ----- | ----- | -- | -- | -- | -- | :--: | :--: | :--: | :--: | -- | -- | -- | -- | --- | --- |
-| Row-3 | Ecape | F1 | F2 | F3 | F4 |    | F5 | F6 | F7 | F8 |    | F9 | F10 | F11 | F12 |
+|       | -6    | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 |  +7 |  +8 | +9 |
+| ----- | ----- | -- | -- | -- | -- | :--: | :--: | :--: | :--: | -- | -- | -- | -- | -- | -- | -- |
+| Row-3 | Ecape | F1 | F2 | F3 | F4 |    | F5 | F6 | F7 | F8 |    | F9 | F10 | F11 | F12 | Power |
 | Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Yen | Delete |
 | Row-1 | Tab   |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
 | Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " | Zig | Return |
@@ -63,6 +63,7 @@ Diagram for quick reference, but check facts below.
 | Row+2 | (fn)  |  ^ | M- | s- |     |    | Space |   |   | s- | G- | Left | Down | Right |   |
 | Row+2J |     |   |   |   |   | Muhenkan | Space | KanaLock   | Henkan |    |    |       |   |
 | Row+2K |     |   |   |   |   |    Hanja | Space | HangulLock |        |    |    |       |   |
+
 ## Special Keys without Control Codes
 
 | KeyName   | Codepoint | Historic   | Description                             |
