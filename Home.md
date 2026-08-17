@@ -59,7 +59,7 @@ Diagram for quick reference, but check facts below.
 | Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Yen | Delete |
 | Row-1 | Tab   |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
 | Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " | Zig | Return |
-| Row+1 |  S-   | Zag |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Up | Ro |  S-    |
+| Row+1 |  S-   | Zag |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Ro | Up |  S-    |
 
 | Row+2  | (fn)  |  ^  | M-  | s-  |     |     | Space |     |    | s- | G- | Left | Down | Right |    |
 | ------ | ----- | --- | --- | --- | --- | --- | ----- | --- | -- | -- | -- | ---- | ---- | ----- | -- |
