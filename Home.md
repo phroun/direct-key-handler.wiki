@@ -91,13 +91,13 @@ Diagram for quick reference, but check facts below.
 The "Same As" column gives equivalencies relevant for many historic Terminals.
 If the Terminal supports the "kitty protocol", these are no longer conflated (see below.)
 
-| KeyName     | Same As     | Codepoint | Historic | Description          |
-| ----------- | ----------- | --- | -------- | -------------------- |
-| Backspace   | ^H ^8       |   8 | BS       | Some Newer Terminals Swap with Delete    |
-| Tab         | ^I          |   9 | HT       |                      |
-| Return      | ^M          |  13 | CR       |                      |
-| Escape      | ^[          |  27 | ESC      |                      |
-| Delete      | ^Backspace  | 127 | DEL      | Some Newer Terminals Swap with Backspace |
+| KeyName     | Same As        | Codepoint | Historic | Description          |
+| ----------- | -------------- | --- | -------- | -------------------- |
+| Backspace   | ^H C-Delete    |   8 | BS       | Some Newer Terminals Swap with Delete    |
+| Tab         | ^I             |   9 | HT       |                      |
+| Return      | ^M             |  13 | CR       |                      |
+| Escape      | ^[             |  27 | ESC      |                      |
+| Delete      | ^8 C-Backspace | 127 | DEL      | Some Newer Terminals Swap with Backspace |
 
 ## Regular Control Codes
 
@@ -143,7 +143,7 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 | ^1       | N/A | No longer a dead key or plain 1      |
 | ^2 ^3 ^4 | N/A | Distinct from their Shifted Versions |
 | ^5 ^6 ^7 | N/A | Distinct from their Shifted Versions |
-| ^8       | N/A | Distinct from BS (8)                 |
+| ^8       | N/A | Distinct from FDel (8)                 |
 | ^9       | N/A | No longer a dead key or plain 9      |
 | ^0       | N/A | No longer a dead key or plain 0      |
 | ^-       | N/A | Distinct from Shifted ^_             |
