@@ -72,7 +72,7 @@ Diagram for quick reference, but check facts below.
 | --------- | --------- | ------- | ---------- | ------- | -- | ------| ----- | ------ | ----- | -------- |
 | Row-2     |  P-=      | P-/     | P-*        | P-Minus |    | Row-2 | P-=   |  P-/   | P-*   | P-Minus  |
 | Row-1     |  P-Home   | P-Up    | P-PageUp   | P-Plus  |    | Row-1 | P-7   |  P-8   | P-9   | P-Plus   |
-| Row-H     |  P-Left   | P-Begin | P-Right    | p-Comma |    | Row-H | P-4   |  P-5   | P-6   | p-,      |
+| Row-H     |  P-Left   | P-Begin | P-Right    | p-,     |    | Row-H | P-4   |  P-5   | P-6   | p-,      |
 | Row+1     |  P-End    | P-Down  | P-PageDown | P-=     |    | Row+1 | P-1   |  P-2   | P-3   | p-=      |
 | Row+2     |  P-Insert |         | P-Delete   | P-Enter |    | Row+2 | P-0   |  P-,   | P-.   | P-Enter  |
 
