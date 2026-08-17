@@ -24,6 +24,8 @@ Canonical Spelling Order: C-G-M-m-S-s-H-^KeyName, but when "G-" is used, the Gly
 
 ## Regular Keys
 
+KeyNames are given for each appliacble Row / Column location:
+
 |       | -6 | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 |
 | ----- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Row-2 |    |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = |    |
@@ -33,14 +35,15 @@ Canonical Spelling Order: C-G-M-m-S-s-H-^KeyName, but when "G-" is used, the Gly
 
 ## Shifted Keys
 
+When a Shifted Key is in a chord, its shifted symbol takes the place of the "S-" modifier prefix.
+KeyNames are given for each appliacble Row / Column location:
+
 |       | -6 | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 |
 | ----- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Row-2 |    |  ~ |  ! |  @ |  # |  $ |  % |  ^ |  & |  * |  ( |  ) |  _ |  + |    |
 | Row-1 |    |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
 | Row-H |    |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " |    |    |
 | Row+1 |    |    |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? |    |    |    |
-
-When a Shifted Key is in a chord, its shifted symbol takes the place of the "S-" modifier prefix.
 
 ## Special Keys and Modifiers in Context
 
