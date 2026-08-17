@@ -84,17 +84,24 @@ Diagram for quick reference, but check facts below.
 | FDel      | Mappable≈8/127 | DEL | "Del" on an IBM PC Compatible Keyboard  |
 | Insert      | N/A |              | "Ins" on an IBM PC Compatible Keyboard  |
 | Enter       | N/A |              | Numeric Keypad Enter                    |
-| Home        | N/A |              |                                         |
-| End         | N/A |              |                                         |
-| Zig         | N/A |              | ISO Extra Key Left of Return            |
-| Zag         | N/A |              | ISO Extra Key Left of Z                 |
-| Ro          | N/A |              | JIS Extra Key Left of Right Shift       |
-| PageUp      | N/A |              |                                         |
-| PageDown    | N/A |              |                                         |
-| Up          | N/A |              | Arrow Up                                |
-| Down        | N/A |              | Arrow Down                              |
-| Left        | N/A |              | Arrow Left                              |
-| Right       | N/A |              | Arrow Right                             |
+| Begin       | N/A |              | Numeric Keypad Begin (Application Mode "5") |
+| Home        | N/A |              |                                          |
+| End         | N/A |              |                                          |
+| Zig         | N/A |              | ISO Extra Key Left of Return             |
+| Zag         | N/A |              | ISO Extra Key Left of Z                  |
+| Yen         | N/A |              |                                          |
+| Ro          | N/A |              | JIS Extra Key Left of Right Shift        |
+| Henkan      | N/A |              | JIS Convert Phonetic Hiragana into Kanji |
+| Muhenkan    | N/A |              | JIS Disable Convert to Kanji             |
+| KanaLock    | N/A |              | JIS Toggles Hiragana / Roman (English)   |
+| Hanja       | N/A |              | Convert Korean to Chinese Hanja          |
+| HangulLock  | N/A |              | Toggles Korean Hangul / Roman (English)  |
+| PageUp      | N/A |              |                                          |
+| PageDown    | N/A |              |                                          |
+| Up          | N/A |              | Arrow Up                                 |
+| Down        | N/A |              | Arrow Down                               |
+| Left        | N/A |              | Arrow Left                               |
+| Right       | N/A |              | Arrow Right                              |
 | CapsLock    | N/A |              |            |
 | ScrollLock  | N/A |              |            |
 | NumLock     | N/A |              | Pad Lock               |
