@@ -61,8 +61,10 @@ Diagram for quick reference, but check facts below.
 | Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " | Zig | Return |
 | Row+1 |  S-   | Zag |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Up | Ro |  S-    |
 | Row+2 | (fn)  |  ^ | M- | s- |     |    | Space |   |   | s- | G- | Left | Down | Right |   |
-| Row+2J |     |   |   |   || Muhenkan | Space | KanaLock   | Henkan |    |    |       |   |
-| Row+2K |     |   |   |   ||    Hanja | Space | HangulLock |        |    |    |       |   |
+
+| -------|-----|---|---|---| --- | --- | ----- | ---------- | ------ | -- | -- | ----- | -- |
+| Row+2J |     |   |   |   || Muhenkan | Space | KanaLock   | Henkan |    |    |       |    |
+| Row+2K |     |   |   |   ||    Hanja | Space | HangulLock |        |    |    |       |    |
 
 ## Special Keys without Control Codes
 
