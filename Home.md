@@ -73,37 +73,40 @@ Diagram for quick reference, but check facts below.
 | Row-2     |  P-=      | P-/     | P-*        | P-Minus |    | Row-2 | P-=   |  P-/   | P-*   | P-Minus  |
 | Row-1     |  P-Home   | P-Up    | P-PageUp   | P-Plus  |    | Row-1 | P-7   |  P-8   | P-9   | P-Plus   |
 | Row-H     |  P-Left   | P-Begin | P-Right    | p-,     |    | Row-H | P-4   |  P-5   | P-6   | p-,      |
-| Row+1     |  P-End    | P-Down  | P-PageDown | P-=     |    | Row+1 | P-1   |  P-2   | P-3   | p-=      |
+| Row+1     |  P-End    | P-Down  | P-PageDown | p-=     |    | Row+1 | P-1   |  P-2   | P-3   | p-=      |
 | Row+2     |  P-Insert |         | P-Delete   | P-Enter |    | Row+2 | P-0   |  P-,   | P-.   | P-Enter  |
 
 ## Special Keys without Control Codes
 
-| KeyName   | Codepoint | Historic   | Description                             |
-| --------- | ----- | ---------- | --------------------------------------- |
-| Space     |    32 | SPC        | Spacebar                                |
-| FDel      |  ≈127 | DEL        | "Del" on an IBM PC Compatible Keyboard  |
-| Insert      | N/A |            | "Ins" on an IBM PC Compatible Keyboard  |
-| Enter       | N/A |            | Numeric Keypad Enter                    |
-| Home        | N/A |            |                                         |
-| End         | N/A |            |                                         |
-| Zig         | N/A |            | ISO-
-| PageUp      | N/A |            |                                         |
-| PageDown    | N/A |            |                                         |
-| Up          | N/A |            | Arrow Up                                |
-| Down        | N/A |            | Arrow Down                              |
-| Left        | N/A |            | Arrow Left                              |
-| Right       | N/A |            | Arrow Right                             |
-| CapsLock    | N/A |            |            |
-| ScrollLock  | N/A |            |            |
-| NumLock     | N/A |            | Pad Lock               |
-| PrintScreen | N/A |            | SysRq                  |
-| Pause       | N/A |            | Break                  |
-| Menu        | N/A |            | Context Menu Key       |
-| F1 F2 F3 F4     | N/A |        | Function Keys          |
-| F5 F6 F7 F8     | N/A |        | Function Keys          |
-| F9 F10 F11 F12  | N/A |        | Function Keys          |
-| F13 F14 F15 F16 | N/A |        | Extended Function Keys |
-| F17 F18 F19 F20 | N/A |        | Extended Function Keys |
+| KeyName   | Codepoint | Historic | Description                             |
+| --------- | ----- | ------------ | --------------------------------------- |
+| Space     |    32 | SPC          | Spacebar                                |
+| FDel      | Mappable≈8/127 | DEL | "Del" on an IBM PC Compatible Keyboard  |
+| Insert      | N/A |              | "Ins" on an IBM PC Compatible Keyboard  |
+| Enter       | N/A |              | Numeric Keypad Enter                    |
+| Home        | N/A |              |                                         |
+| End         | N/A |              |                                         |
+| Zig         | N/A |              | ISO Extra Key Left of Return            |
+| Zag         | N/A |              | ISO Extra Key Left of Z                 |
+| Ro          | N/A |              | JIS Extra Key Left of Right Shift       |
+| PageUp      | N/A |              |                                         |
+| PageDown    | N/A |              |                                         |
+| Up          | N/A |              | Arrow Up                                |
+| Down        | N/A |              | Arrow Down                              |
+| Left        | N/A |              | Arrow Left                              |
+| Right       | N/A |              | Arrow Right                             |
+| CapsLock    | N/A |              |            |
+| ScrollLock  | N/A |              |            |
+| NumLock     | N/A |              | Pad Lock               |
+| PrintScreen | N/A |              | SysRq                  |
+| Pause       | N/A |              | Break                  |
+| Menu        | N/A |              | Context Menu (Application Key)       |
+| F1 F2 F3 F4     | N/A |          | Function Keys          |
+| F5 F6 F7 F8     | N/A |          | Function Keys          |
+| F9 F10 F11 F12  | N/A |          | Function Keys          |
+| F13 F14 F15 F16 | N/A |        | Extended Function Keys   |
+| F17 F18 F19 F20 | N/A |        | Extended Function Keys   |
+| Power           | N/A |        | Probably invisible (Host's Power key) |
 
 ## Special Keys with Historic Control Key Equivalents
 
