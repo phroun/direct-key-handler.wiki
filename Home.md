@@ -42,8 +42,7 @@ Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the
 
 A release is reported under the name its PRESS was reported under, not one
 derived again from the modifiers as they stand at release time — let go of
-Control a moment before the letter and the two would otherwise not match. A
-release for a key DKH never reported down is not sent at all.
+Control a moment before the letter and the two would otherwise not match.
 
 ## Regular Keys
 
