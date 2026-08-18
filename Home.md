@@ -240,7 +240,7 @@ Bare modifiers do not send repeat events.
 
 | Event                | Meaning                                            |
 | -------------------- | -------------------------------------------------- |
-| Mouse@x,y            | Where the pointer is. Always sent before any click action. |
+| Mouse@x,y            | Pointer position report.                           |
 | MouseLeft            | Left button down (also MouseMiddle, MouseRight)    |
 | MouseLeft:Release    | Left button up                                     |
 | MouseDragLeft@x,y    | Motion with the left button held                   |
