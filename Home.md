@@ -14,7 +14,7 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | Control     | C- or ^     | Ctrl+              | ⌃ control        |     4 | 4 ControlMask        |               |
 | Mega        | M-          | Alt+               | ⌥ option         |     2 | 8 Alt (Mod1Mask)     |               |
 | Micro       | m-          | ⎇ N/A             | ⎇ N/A            |    32 | 8 Mod1Mask (Meta)    |               |
-| NumLock     |             | NumLock            |                  |   128 | 16 Mod2Mask          |               |
+| NumLock     |             | NumLock            | ⌧ clear          |   128 | 16 Mod2Mask          |               |
 | ScrollLock  |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
 | Super       | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
 | Glyph       | G-          | AltGr+ (Right Alt) | N/A              |  256* | 128 Mod5Mask         | Levels 3 & 4  |
@@ -59,9 +59,9 @@ Diagram for quick reference, but check facts below.
 | ----- | ----- | -- | -- | -- | -- | :--: | :--: | :--: | :--: | -- | -- | -- | -- | -- | -- | -- |
 | Row-3 | Ecape | F1 | F2 | F3 | F4 |    | F5 | F6 | F7 | F8 |    | F9 | F10 | F11 | F12 | Power |
 | Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Yen | Delete |
-| Row-1 | Tab   |    |  Q |  W |  E |  R |  T |  Y |  U |  I |  O |  P |  { |  } | \| |
-| Row-H |       |    |  A |  S |  D |  F |  G |  H |  J |  K |  L |  : |  " | Zig | Return |
-| Row+1 |  S-   | Zag |  Z |  X |  C |  V |  B |  N |  M |  < |  > |  ? | Ro | Up |  S-    |
+| Row-1 | Tab   |    |  q |  w |  e |  r |  t |  y |  u |  i |  o |  p |  { |  } | \| |
+| Row-H |       |    |  a |  s |  d |  f |  g |  h |  j |  k |  l |  : |  " | Zig | Return |
+| Row+1 |  S-   | Zag |  z |  x |  c |  v |  b |  n |  m |  < |  > |  ? | Ro | Up |  S-    |
 
 | Row+2  | (fn)  |  ^  | M-  | s-  |     | Space |      | s- | G- | Left | Down | Right |    |
 | ------ | ----- | --- | --- | --- | --- | ----- | ---- | -- | -- | ---- | ---- | ----- | -- |
