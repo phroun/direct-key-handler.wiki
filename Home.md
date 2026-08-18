@@ -32,7 +32,7 @@ Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the
 
 ## Regular Keys
 
-KeyNames are given for each appliacble Row / Column location:
+KeyNames are given for each applicable Row / Column location:
 
 |       | -6 | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 |
 | ----- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -59,7 +59,7 @@ Diagram for quick reference, but check facts below.
 
 |       | -6    | -5 | -4 | -3 | -2 | -1 |  0 | +1 | +2 | +3 | +4 | +5 | +6 |  +7 |  +8 | +9 |
 | ----- | ----- | -- | -- | -- | -- | :--: | :--: | :--: | :--: | -- | -- | -- | -- | -- | -- | -- |
-| Row-3 | Ecape | F1 | F2 | F3 | F4 |    | F5 | F6 | F7 | F8 |    | F9 | F10 | F11 | F12 | Power |
+| Row-3 | Escape | F1 | F2 | F3 | F4 |    | F5 | F6 | F7 | F8 |    | F9 | F10 | F11 | F12 | Power |
 | Row-2 |       |  ` |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |  0 |  - |  = | Yen | Delete |
 | Row-1 | Tab   |    |  q |  w |  e |  r |  t |  y |  u |  i |  o |  p |  { |  } | \| |
 | Row-H |       |    |  a |  s |  d |  f |  g |  h |  j |  k |  l |  : |  " | Zig | Return |
@@ -85,7 +85,7 @@ The status of NumLock determines whether the keypad is in Application Mode (off)
 The "P-" and "p-" prefixes fallback to each other unless they are separately bound.
 
     - "P-," is a bottom row separator comma from PC98.
-    - "p-," is the separato comma above Enter on the DEC LK201 and AS-400, and a comma in the same position is on some modern USB keypads.
+    - "p-," is the separator comma above Enter on the DEC LK201 and AS-400, and a comma in the same position is on some modern USB keypads.
     - "P-=" is the equal sign on the top row of the Numeric Keypad.
     - "p-=" is the equal sign above KeyPad enter on the AS-400.
 
