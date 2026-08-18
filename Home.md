@@ -12,8 +12,8 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | Shift       | S-          | ⇧ Shift+           | ⇧ shift          |     1 | 1 ShiftMask          | Level 2       |
 | CapsLock    |             | Caps Lock          | caps lock        |    64 | 2 LockMask           |               |
 | Control     | C- or ^     | Ctrl+              | ⌃ control        |     4 | 4 ControlMask        |               |
-| Mega        | M-          | Alt+               | ⌥ option         |     2 | 8 Alt (Mod1Mask)     |               |
-| Micro       | m-          | ⎇ N/A             | ⎇ N/A            |    32 | 8 Mod1Mask (Meta)    |               |
+| Mega        | M-          | Alt+               | ⌥ option         |     2 | 8 Alt (Mod1Mask) **  |               |
+| Micro       | m-          | ⎇ N/A             | ⎇ N/A            |    32 | 8 Mod1Mask (Meta) ** |               |
 | NumLock     |             | NumLock            | ⌧ clear          |   128 | 16 Mod2Mask          |               |
 | ScrollLock  |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
 | Super       | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
@@ -27,6 +27,8 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the Glyph (provided by the host OS) itself is given in place of the ordinary KeyName.
 
 * We accept a kitty protocol unofficial extension where kitty modifier bitmask 256 indicates an AltGr shifted character.
+
+** Under X11 on an IBM/PC, where there isn't a native "Meta" key, "Alt" is frequently mapped to Mod1Mask.
 
 ## Regular Keys
 
