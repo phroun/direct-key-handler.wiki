@@ -18,7 +18,7 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 | ScrollLock  |             | ScrollLock         |                  |       | 32 Mod3Mask          |               |
 | Super       | s-          | ❖/⊞ System         | ⌘ command        |     8 | 64 Mod4Mask          |               |
 | Glyph       | G-          | AltGr+ (Right Alt) | N/A              |  256* | 128 Mod5Mask         | Levels 3 & 4  |
-| Hyper       | H-          | Both Alts/Ctrls    | Both Option/Ctrl |    16 | Hyper_L or Hyper_R   |               |
+| Hyper       | H-          | Both Alts/Ctrls/Systems | Both Option/Ctrls/Cmds |    16 | Hyper_L or Hyper_R   |               |
 | KanaLock    |             |                    |                  |       |                      |               |
 | HangulLock  |             |                    |                  |       |                      |               |
 | Pad         | P-          | Numeric Keypad     | Numeric Keypad   |       |                      |               |
