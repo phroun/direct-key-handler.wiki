@@ -32,7 +32,7 @@ Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the
      ** Under X11 on an IBM/PC, where there isn't a native "Meta" key, "Alt"
         is frequently mapped to Mod1Mask.
 
-### Event Suffixes
+## Event Suffixes
 
 | Suffix    | Meaning                                                     |
 | --------- | ----------------------------------------------------------- |
@@ -215,7 +215,7 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 | ^/       | N/A | Distinct from Shifted ^? and ^_           |
 | ^?       | N/A | Distinct from Unshifted ^/ and Shifted ^_ |
 
-### Modifier Keys Reporting Themselves
+## Modifier Keys Reporting Themselves
 
 When "kitty protocol" report_all_keys enhancement is enabled, direct-key-handler
 can track presses and releases of the bare modifier keys themselves.
@@ -236,7 +236,7 @@ only one key, reports "Mod".
 
 Bare modifiers do not send repeat events.
 
-### Mouse Events
+## Mouse Events
 
 | Event                | Meaning                                            |
 | -------------------- | -------------------------------------------------- |
@@ -257,7 +257,7 @@ The X10 encoding's release does not say which button came up. DKH remembers
 which buttons it reported down and releases each of them by name, so there is
 never a release naming no button.
 
-### Terminal Replies
+## Terminal Replies
 
 | Event      | Meaning                                                     |
 | ---------- | ----------------------------------------------------------- |
