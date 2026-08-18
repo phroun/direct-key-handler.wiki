@@ -165,8 +165,8 @@ never a release naming no button.
 
 | KeyName   | Codepoint | Historic | Description                             |
 | --------- | ----- | ------------ | --------------------------------------- |
-| Space     |    32 | SPC          | Spacebar                                |
-| FDel      | Mappable≈8/127 | DEL | "Del" on an IBM PC Compatible Keyboard  |
+| Space       |  32 | SPC          | Spacebar                                |
+| FDel        | N/A |              | "Del" on an IBM PC Compatible Keyboard  |
 | Insert      | N/A |              | "Ins" on an IBM PC Compatible Keyboard  |
 | Enter       | N/A |              | Numeric Keypad Enter                    |
 | Begin       | N/A |              | Numeric Keypad Begin (Application Mode "5") |
@@ -189,7 +189,7 @@ never a release naming no button.
 | Right       | N/A |              | Arrow Right                              |
 | CapsLock    | N/A |              |            |
 | ScrollLock  | N/A |              |            |
-| Clear       | N/A |              | The pad's lock cap, pressed WITH a modifier. Pressed alone it is eaten and reported as a lock state instead — see The Numeric Keypad. |
+| Clear       | N/A |              | Reported when NumLock is pressed with a Held Modifier |
 | PrintScreen | N/A |              | SysRq                  |
 | Pause       | N/A |              | Break                  |
 | Menu        | N/A |              | Context Menu (Application Key)       |
@@ -247,22 +247,22 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 
 ## Additional Keys when "kitty protocol" is Enabled
 
-| KeyName  | Codepoint | Difference                           |
-| -------- | --- | ------------------------------------ |
-| ^H       |   8 | Distinct from Backspace              |
-| ^I       |   9 | Distinct from Tab                    |
-| ^M       |  13 | Distinct from Return                 |
-| ^`       | N/A | No longer a dead key or plain `      |
-| ^~       | N/A | Distinct from Unshifted ^`           |
-| ^1       | N/A | No longer a dead key or plain 1      |
-| ^2 ^3 ^4 | N/A | Distinct from their Shifted Versions |
-| ^5 ^6 ^7 | N/A | Distinct from their Shifted Versions |
-| ^8       | N/A | Distinct from Delete (DEL/127)       |
-| ^9       | N/A | No longer a dead key or plain 9      |
-| ^0       | N/A | No longer a dead key or plain 0      |
-| ^-       | N/A | Distinct from Shifted ^_             |
-| ^=       | N/A | No longer a dead key or plain        |
-| ^; ^'    | N/A | No longer dead keys or plain symbols |
-| ^, ^.    | N/A | No longer dead keys or plain symbols |
-| ^/       | N/A | Distinct from Shifted ^? and ^_      |
+| KeyName  | Codepoint | Difference                          |
+| -------- | --- | ----------------------------------------- |
+| ^H       |   8 | Distinct from Backspace                   |
+| ^I       |   9 | Distinct from Tab                         |
+| ^M       |  13 | Distinct from Return                      |
+| ^`       | N/A | No longer a dead key or plain `           |
+| ^~       | N/A | Distinct from Unshifted ^`                |
+| ^1       | N/A | No longer a dead key or plain 1           |
+| ^2 ^3 ^4 | N/A | Distinct from their Shifted Versions      |
+| ^5 ^6 ^7 | N/A | Distinct from their Shifted Versions      |
+| ^8       | N/A | Distinct from Delete (DEL/127)            |
+| ^9       | N/A | No longer a dead key or plain 9           |
+| ^0       | N/A | No longer a dead key or plain 0           |
+| ^-       | N/A | Distinct from Shifted ^_                  |
+| ^=       | N/A | No longer a dead key or plain             |
+| ^; ^'    | N/A | No longer dead keys or plain symbols      |
+| ^, ^.    | N/A | No longer dead keys or plain symbols      |
+| ^/       | N/A | Distinct from Shifted ^? and ^_           |
 | ^?       | N/A | Distinct from Unshifted ^/ and Shifted ^_ |
