@@ -26,9 +26,11 @@ A key chord token is a combination of optional modifier prefixes plus a base Key
 
 Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the Glyph (provided by the host OS) itself is given in place of the ordinary KeyName.
 
-     * We accept a kitty protocol unofficial extension where kitty modifier bitmask 256 indicates an AltGr shifted character.
+      * We accept a kitty protocol unofficial extension where kitty modifier
+        bitmask 256 indicates an AltGr shifted character.
 
-     ** Under X11 on an IBM/PC, where there isn't a native "Meta" key, "Alt" is frequently mapped to Mod1Mask.
+     ** Under X11 on an IBM/PC, where there isn't a native "Meta" key, "Alt"
+        is frequently mapped to Mod1Mask.
 
 ## Regular Keys
 
