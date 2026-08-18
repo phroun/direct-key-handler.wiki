@@ -183,7 +183,7 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 | ^1       | N/A | No longer a dead key or plain 1      |
 | ^2 ^3 ^4 | N/A | Distinct from their Shifted Versions |
 | ^5 ^6 ^7 | N/A | Distinct from their Shifted Versions |
-| ^8       | N/A | Distinct from FDel (8)                 |
+| ^8       | N/A | Distinct from Delete (DEL/127)       |
 | ^9       | N/A | No longer a dead key or plain 9      |
 | ^0       | N/A | No longer a dead key or plain 0      |
 | ^-       | N/A | Distinct from Shifted ^_             |
