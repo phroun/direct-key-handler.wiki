@@ -82,6 +82,12 @@ The status of NumLock determines whether the keypad is in Application Mode (off)
 | Row+1 |  P-End    | P-Down  | P-PageDown | p-=     |    | Row+1 | P-1   |  P-2   | P-3   | p-=      |
 | Row+2 |  P-Insert | P-,     | P-Delete   | P-Enter |    | Row+2 | P-0   |  P-,   | P-.   | P-Enter  |
 
+The lock cap itself is not a key. Pressed alone — with no modifier but the pad's
+own — DKH eats it, flips the lock, and reports the new state to whoever asked
+for it, so a UI can show an indicator even on a Mac, where the OS keeps no such
+latch. Pressed WITH a modifier it is the KeyName "Clear", which is a binding
+worth having; the state is not.
+
 The "P-" and "p-" prefixes fallback to each other unless they are separately bound.
 
     - "P-," is a bottom row separator comma from PC98.
@@ -89,12 +95,78 @@ The "P-" and "p-" prefixes fallback to each other unless they are separately bou
     - "P-=" is the equal sign on the top row of the Numeric Keypad.
     - "p-=" is the equal sign above KeyPad enter on the AS-400.
 
+## Events That Are Not Key Chords
+
+Everything above names a key. DKH also reports things that are not chords, and
+they share one shape so a consumer can learn the vocabulary once.
+
+### Event Suffixes
+
+| Suffix    | Meaning                                                     |
+| --------- | ----------------------------------------------------------- |
+| (none)    | A press. The plain name IS the press.                       |
+| :Repeat   | The key is still down and the terminal said so again.       |
+| :Release  | The key came up.                                            |
+
+A release is reported under the name its PRESS was reported under, not one
+derived again from the modifiers as they stand at release time — let go of
+Control a moment before the letter and the two would otherwise not match. A
+release for a key DKH never reported down is not sent at all.
+
+### Modifier Keys Reporting Themselves
+
+Under the kitty protocol's report_all_keys enhancement the modifier keys send
+their own presses. They are named by side and by the letter their prefix uses:
+
+| Event           | Meaning                                       |
+| --------------- | --------------------------------------------- |
+| LMod:S          | Left Shift went down                          |
+| RMod:C          | Right Control went down                       |
+| LMod:M:Release  | Left Mega came up                             |
+| Mod:H           | A Hyper with no side to report                |
+
+The letters are the prefix letters: S C M m s H G. The side leads because a
+chord already carries which modifiers were held — a modifier reporting itself
+is only worth hearing when the question is WHICH cap. A producer that cannot
+tell the sides apart, or a modifier with only one key, reports "Mod".
+
+Modifiers do not repeat: nothing has changed between one report and the next.
+
+### Mouse
+
+| Event                | Meaning                                            |
+| -------------------- | -------------------------------------------------- |
+| Mouse@x,y            | Where the pointer is. Sent before its action.      |
+| MouseLeft            | Left button down (also MouseMiddle, MouseRight)    |
+| MouseLeft:Release    | Left button up                                     |
+| MouseDragLeft@x,y    | Motion with the left button held                   |
+| MouseDrag@x,y        | Motion with NO button held (all-motion tracking)   |
+| MouseScrollUp        | Wheel (also Down, Left, Right)                     |
+
+Coordinates are 1-based, and are cells unless the terminal was asked for
+SGR-Pixels, in which case they are pixels. A drag carries its position in the
+name because a drag IS its position; everything else is preceded by Mouse@x,y.
+
+Modifier prefixes apply as they do to keys: "C-M-S-MouseLeft". The mouse
+encodings carry only Shift, Mega and Control.
+
+The X10 encoding's release does not say which button came up. DKH remembers
+which buttons it reported down and releases each of them by name, so there is
+never a release naming no button.
+
+### Terminal Replies
+
+| Event      | Meaning                                                     |
+| ---------- | ----------------------------------------------------------- |
+| APC:body   | An Application Program Command reply, body verbatim         |
+| DA1:params | A Device Attributes reply, parameters verbatim              |
+
 ## Special Keys without Control Codes
 
 | KeyName   | Codepoint | Historic | Description                             |
 | --------- | ----- | ------------ | --------------------------------------- |
-| Space       |  32 | SPC          | Spacebar                                |
-| FDel        | N/A |              | "Del" on an IBM PC Compatible Keyboard  |
+| Space     |    32 | SPC          | Spacebar                                |
+| FDel      | Mappable≈8/127 | DEL | "Del" on an IBM PC Compatible Keyboard  |
 | Insert      | N/A |              | "Ins" on an IBM PC Compatible Keyboard  |
 | Enter       | N/A |              | Numeric Keypad Enter                    |
 | Begin       | N/A |              | Numeric Keypad Begin (Application Mode "5") |
@@ -117,7 +189,7 @@ The "P-" and "p-" prefixes fallback to each other unless they are separately bou
 | Right       | N/A |              | Arrow Right                              |
 | CapsLock    | N/A |              |            |
 | ScrollLock  | N/A |              |            |
-| Clear       | N/A |              | Reported when NumLock is pressed with a Held Modifier |
+| Clear       | N/A |              | The pad's lock cap, pressed WITH a modifier. Pressed alone it is eaten and reported as a lock state instead — see The Numeric Keypad. |
 | PrintScreen | N/A |              | SysRq                  |
 | Pause       | N/A |              | Break                  |
 | Menu        | N/A |              | Context Menu (Application Key)       |
