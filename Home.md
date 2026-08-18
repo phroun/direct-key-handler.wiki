@@ -93,8 +93,8 @@ The "P-" and "p-" prefixes fallback to each other unless they are separately bou
 
 | KeyName   | Codepoint | Historic | Description                             |
 | --------- | ----- | ------------ | --------------------------------------- |
-| Space     |    32 | SPC          | Spacebar                                |
-| FDel      | Mappable≈8/127 | DEL | "Del" on an IBM PC Compatible Keyboard  |
+| Space       |  32 | SPC          | Spacebar                                |
+| FDel        | N/A |              | "Del" on an IBM PC Compatible Keyboard  |
 | Insert      | N/A |              | "Ins" on an IBM PC Compatible Keyboard  |
 | Enter       | N/A |              | Numeric Keypad Enter                    |
 | Begin       | N/A |              | Numeric Keypad Begin (Application Mode "5") |
