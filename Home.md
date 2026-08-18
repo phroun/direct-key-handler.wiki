@@ -32,6 +32,19 @@ Canonical Spelling Order: C-G-M-m-S-s-H-P-p-^KeyName, but when "G-" is used, the
      ** Under X11 on an IBM/PC, where there isn't a native "Meta" key, "Alt"
         is frequently mapped to Mod1Mask.
 
+### Event Suffixes
+
+| Suffix    | Meaning                                                     |
+| --------- | ----------------------------------------------------------- |
+| (none)    | A pressed Key or chord. The plain name IS the press.        |
+| :Repeat   | The key is still down and the terminal said so again.       |
+| :Release  | The key came up.                                            |
+
+A release is reported under the name its PRESS was reported under, not one
+derived again from the modifiers as they stand at release time — let go of
+Control a moment before the letter and the two would otherwise not match. A
+release for a key DKH never reported down is not sent at all.
+
 ## Regular Keys
 
 KeyNames are given for each applicable Row / Column location:
@@ -203,24 +216,6 @@ If the Terminal supports the "kitty protocol", these are no longer conflated (se
 | ^/       | N/A | Distinct from Shifted ^? and ^_           |
 | ^?       | N/A | Distinct from Unshifted ^/ and Shifted ^_ |
 
-## Events That Are Not Key Chords
-
-Everything above names a key. DKH also reports things that are not chords, and
-they share one shape so a consumer can learn the vocabulary once.
-
-### Event Suffixes
-
-| Suffix    | Meaning                                                     |
-| --------- | ----------------------------------------------------------- |
-| (none)    | A press. The plain name IS the press.                       |
-| :Repeat   | The key is still down and the terminal said so again.       |
-| :Release  | The key came up.                                            |
-
-A release is reported under the name its PRESS was reported under, not one
-derived again from the modifiers as they stand at release time — let go of
-Control a moment before the letter and the two would otherwise not match. A
-release for a key DKH never reported down is not sent at all.
-
 ### Modifier Keys Reporting Themselves
 
 When "kitty protocol" report_all_keys enhancement is enabled, direct-key-handler
@@ -242,7 +237,7 @@ only one key, reports "Mod".
 
 Bare modifiers do not send repeat events.
 
-### Mouse
+### Mouse Events
 
 | Event                | Meaning                                            |
 | -------------------- | -------------------------------------------------- |
