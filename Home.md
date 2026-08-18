@@ -229,7 +229,7 @@ They are named by side and by the letter their prefix uses:
 | LMod:M:Release  | Left Mega came up                             |
 | Mod:H           | A Hyper with no side to report                |
 
-The letters are the prefix letters: S C M m s H G.
+The letters are the prefix letters: S C M m s H.
 
 A producer that cannot tell the sides apart, or a modifier with
 only one key, reports "Mod".
