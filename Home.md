@@ -117,7 +117,7 @@ The "P-" and "p-" prefixes fallback to each other unless they are separately bou
 | Right       | N/A |              | Arrow Right                              |
 | CapsLock    | N/A |              |            |
 | ScrollLock  | N/A |              |            |
-| NumLock     | N/A |              | Pad Lock               |
+| Clear       | N/A |              | Reported when NumLock is pressed with a Held Modifier |
 | PrintScreen | N/A |              | SysRq                  |
 | Pause       | N/A |              | Break                  |
 | Menu        | N/A |              | Context Menu (Application Key)       |
